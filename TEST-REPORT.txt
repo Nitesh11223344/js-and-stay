@@ -1,0 +1,33 @@
+JAWAI SAFARI AND STAY — LOCAL FUNCTION TEST REPORT
+Generated: 13 November 2026
+
+RESULTS (LOCAL FILE/CODE VALIDATION)
+PASS — 15 HTML pages including contact, safari booking, stay booking, quick enquiry,
+       regular enquiry, standalone calculator, cart, and WhatsApp review page.
+PASS — Checked 449 internal/external anchor hrefs and 245 img references.
+       No missing relative HTML path, image, or hash target in checked pages.
+PASS — Checked 91 inline JavaScript snippets with Node.js --check: 0 syntax errors.
+PASS — All six safari Book Now URLs include a package-specific ?experience= value
+       matching an actual option on the safari booking form.
+PASS — All four stay Request Availability URLs include ?stay= matching a stay option.
+PASS — Ten unique Add to Cart deep links map to known catalog items and prices.
+PASS — Form submit functions in safari booking, stay booking, regular enquiry,
+       and quick enquiry simulated with Node.js: message stored and redirected to
+       booking-confirmation.html instead of opening WhatsApp immediately.
+PASS — Cart deep-link -> localStorage persistence -> checkout message -> review page
+       simulated with Node.js.
+PASS — FAQ child-policy fragment points to the visible child-policy section.
+
+LIMITATIONS / MANUAL LIVE-SITE ACCEPTANCE TESTS
+- Full Chromium browser testing was unavailable in this environment, so no claim
+  is made that every interactive control was exercised on a real device.
+- Test physical mobile menu, hero/photo carousels, safari filters, itinerary tabs,
+  FAQ expansion/search, calculator recalculation, date validation, package booking
+  prefill, cart remove/clear, and all main buttons once hosted.
+- WhatsApp cannot be auto-sent from a static webpage: user must click WhatsApp
+  from the review page and press Send. Verify receipt in the actual WhatsApp account.
+- Meta Pixel PageView/Contact should be checked on the hosted domain in Meta Events
+  Manager/Pixel Helper. External events and analytics were not verified here.
+- Reservations, payment, availability and business inbox receipt are NOT server-backed.
+- Confirm owner WhatsApp +91 77289 25865, email jawaisafariandstay@gmail.com,
+  and domain jawaisafariandstay.com before running ads.
